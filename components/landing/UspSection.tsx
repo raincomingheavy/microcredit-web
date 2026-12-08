@@ -16,7 +16,7 @@ export function UspSection({ items }: UspSectionProps) {
           <SectionHeading
             align="left"
             title="Built for people the credit system left out"
-            description="Freelancers, gig workers, and local merchants already earn consistently. TrustLend converts verified financial behavior into transparent credit lines."
+            description="Freelancers, gig workers, and local merchants already earn consistently. MicroCredit converts verified financial behavior into transparent credit lines."
           />
 
           <ul className="grid gap-px overflow-hidden rounded-lg border border-border bg-border sm:grid-cols-2">

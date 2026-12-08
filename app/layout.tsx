@@ -27,11 +27,11 @@ const jetbrains = JetBrains_Mono({
 
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000"),
-  title: "TrustLend — Reputation-Based Micro-Lending for Everyone",
+  title: "MicroCredit — Reputation-Based Micro-Lending for Everyone",
   description:
-    "TrustLend is a decentralized micro-lending marketplace that empowers unbanked gig workers and freelancers in emerging markets to access credit based on real financial behavior — not collateral or credit history.",
+    "MicroCredit is a decentralized micro-lending marketplace that empowers unbanked gig workers and freelancers in emerging markets to access credit based on real financial behavior — not collateral or credit history.",
   keywords: [
-    "TrustLend",
+    "MicroCredit",
     "micro-lending",
     "DeFi",
     "blockchain",
@@ -41,18 +41,18 @@ export const metadata: Metadata = {
     "gig economy",
     "crypto lending",
   ],
-  authors: [{ name: "TrustLend" }],
+  authors: [{ name: "MicroCredit" }],
   icons: {
     icon: "/logo.png",
     shortcut: "/logo.png",
     apple: "/logo.png",
   },
   openGraph: {
-    title: "TrustLend — Reputation-Based Micro-Lending",
+    title: "MicroCredit — Reputation-Based Micro-Lending",
     description:
       "Access credit based on real financial behavior. 1.7 billion unbanked adults deserve better.",
     type: "website",
-    images: [{ url: "/logo.png", width: 512, height: 512, alt: "TrustLend Logo" }],
+    images: [{ url: "/logo.png", width: 512, height: 512, alt: "MicroCredit Logo" }],
   },
 };
 

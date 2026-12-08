@@ -92,7 +92,7 @@ function CreatePoolForm({ onCreated }: { onCreated: () => void }) {
                 name="name"
                 type="text"
                 required
-                placeholder="e.g. TrustLend Alpha Pool"
+                placeholder="e.g. MicroCredit Alpha Pool"
                 className="workspace-input"
               />
             </div>

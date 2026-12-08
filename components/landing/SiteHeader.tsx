@@ -39,11 +39,11 @@ export function SiteHeader({ items, isAuthenticated = false }: SiteHeaderProps) 
       )}
     >
       <div className="crypto-container flex h-16 items-center justify-between gap-4">
-        <Link href="/" className="flex items-center gap-3" aria-label="TrustLend home">
+        <Link href="/" className="flex items-center gap-3" aria-label="MicroCredit home">
           <BrandMark />
           <span className="leading-tight">
             <strong className="block font-display text-base font-bold tracking-[-0.02em] text-fg">
-              TrustLend
+              MicroCredit
             </strong>
             <small className="hidden font-mono text-[11px] text-fg-subtle sm:block">
               Soroban Credit Ledger

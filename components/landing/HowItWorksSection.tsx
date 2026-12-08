@@ -65,7 +65,7 @@ export function HowItWorksSection({ steps }: HowItWorksSectionProps) {
           <div
             className="flex flex-col divide-y divide-border bg-surface"
             role="tablist"
-            aria-label="How TrustLend works"
+            aria-label="How MicroCredit works"
             onKeyDown={onRailKeyDown}
           >
             {steps.map((step, index) => {

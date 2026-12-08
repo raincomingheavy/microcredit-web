@@ -63,7 +63,7 @@ export function AuthPageClient() {
 
         <Link href="/" className="relative flex items-center gap-3">
           <BrandMark />
-          <span className="font-display text-lg font-bold tracking-tight text-white">TrustLend</span>
+          <span className="font-display text-lg font-bold tracking-tight text-white">MicroCredit</span>
         </Link>
 
         <div className="relative max-w-md">
@@ -117,7 +117,7 @@ export function AuthPageClient() {
         >
           <div className="mb-8 flex items-center gap-3 lg:hidden">
             <BrandMark className="h-8 w-8" />
-            <span className="font-display text-lg font-bold tracking-tight">TrustLend</span>
+            <span className="font-display text-lg font-bold tracking-tight">MicroCredit</span>
           </div>
 
           <h1 className="font-display text-3xl font-bold tracking-tight text-fg">Connect your wallet</h1>
@@ -177,7 +177,7 @@ export function AuthPageClient() {
           </p>
 
           <p className="mt-10 text-center text-xs text-fg-subtle">
-            By continuing you agree to TrustLend&apos;s{" "}
+            By continuing you agree to MicroCredit&apos;s{" "}
             <a href="#" className="font-medium text-fg-muted underline-offset-2 hover:underline">
               Terms
             </a>{" "}

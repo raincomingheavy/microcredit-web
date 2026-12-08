@@ -140,9 +140,9 @@ export function WorkspaceFrame({
   const sidebar = (
     <div className="flex h-full flex-col">
       <div className="flex items-center justify-between border-b border-border px-5 pb-4 pt-5">
-        <Link href="/" className="flex items-center gap-3" aria-label="TrustLend home">
+        <Link href="/" className="flex items-center gap-3" aria-label="MicroCredit home">
           <BrandMark className="h-8 w-8" />
-          <span className="font-display text-lg font-bold tracking-tight text-fg">TrustLend</span>
+          <span className="font-display text-lg font-bold tracking-tight text-fg">MicroCredit</span>
         </Link>
         <button
           type="button"

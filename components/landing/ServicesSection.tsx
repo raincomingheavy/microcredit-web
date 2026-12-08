@@ -67,7 +67,7 @@ export function ServicesSection({ metrics, content }: ServicesSectionProps) {
             <div className="relative mt-6 aspect-[16/9] w-full overflow-hidden rounded-md border border-border bg-[#090B10]">
               <Image
                 src="/assets/protocol-architecture.jpg"
-                alt="TrustLend multi-layered sovereign credit settlement architecture"
+                alt="MicroCredit multi-layered sovereign credit settlement architecture"
                 fill
                 sizes="(max-width: 1024px) 100vw, 480px"
                 className="object-cover object-center"

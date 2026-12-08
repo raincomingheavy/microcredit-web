@@ -38,7 +38,7 @@ const WALLET_OPTIONS: WalletOption[] = [
   {
     provider: "freighter",
     title: "Varial",
-    description: "Use the Varial browser extension wallet (formerly Freighter) already supported by TrustLend.",
+    description: "Use the Varial browser extension wallet (formerly Freighter) already supported by MicroCredit.",
   },
   {
     provider: "walletconnect",
@@ -66,7 +66,7 @@ export function WalletSelectionModal({
   onSelect,
   onClose,
   title = "Select a Stellar wallet",
-  description = "Choose how you want to connect and sign transactions on TrustLend.",
+  description = "Choose how you want to connect and sign transactions on MicroCredit.",
 }: WalletSelectionModalProps) {
   const closeButtonRef = useRef<HTMLButtonElement>(null);
   const firstOptionRef = useRef<HTMLButtonElement>(null);

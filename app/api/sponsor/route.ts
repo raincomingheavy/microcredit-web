@@ -19,7 +19,7 @@ import {
 } from "@/lib/stellar/sponsorship";
 
 /**
- * TrustLend Advanced Feature: Fee Sponsorship (Gasless Transactions)
+ * MicroCredit Advanced Feature: Fee Sponsorship (Gasless Transactions)
  *
  * POST /api/sponsor   Body: { xdr: string }
  *
@@ -31,7 +31,7 @@ import {
  *   2. requires an authenticated borrower session;
  *   3. applies per-user and per-wallet sponsorship budgets;
  *   4. validates the inner transaction (lib/stellar/sponsorship.ts) — it must
- *      be a single, signed invocation of an official TrustLend contract, sourced
+ *      be a single, signed invocation of an official MicroCredit contract, sourced
  *      from the borrower's own wallet, within the sponsorship fee ceiling;
  *
  * and only then signs the fee bump.

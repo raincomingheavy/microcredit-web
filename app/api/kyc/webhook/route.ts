@@ -140,7 +140,7 @@ export async function GET(request: NextRequest) {
 
   return NextResponse.json({
     ok: true,
-    service: "TrustLend KYC Webhook",
+    service: "MicroCredit KYC Webhook",
     provider: "SumSub",
   });
 }
